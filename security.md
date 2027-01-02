@@ -185,7 +185,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Helldivers 2 · Updated 2027-01-01 · Shared under the MIT License*
+*Helldivers 2 · Updated 2027-01-02 · Shared under the MIT License*
 
 
-*Last updated: 2027-01-01*
+*Last updated: 2027-01-02*
